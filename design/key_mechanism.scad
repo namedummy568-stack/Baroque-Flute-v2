@@ -1,6 +1,6 @@
 // Sample OpenSCAD code for a flute key
 // Key dimensions
-key_length = 50;
+key_length = 55;
 key_width = 10;
 key_thickness = 2;
 hole_diameter = 5;
